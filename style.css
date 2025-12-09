@@ -1,0 +1,100 @@
+.header{
+    background-color: green;
+    
+    text-align: center;
+    height: 500px;
+    
+    
+}
+
+h1{
+    text-align: center;
+    color: white;
+    margin-bottom: 200px;
+}
+
+.yozuv{
+    color: white;
+    margin-bottom: 200px;
+    margin-top: 65px;
+}
+
+.rasm{
+    margin-bottom: 100px;
+   font-weight: 2000px;
+}
+
+
+.rang{
+    background-color: lightgray;
+}
+.joy{
+    margin-bottom: 20px;
+    margin: 10px;
+    height: 20px;
+    width: 300px;
+    text-align: left;
+}
+
+.joy2{
+     margin-bottom: 20px;
+    margin: 10px;
+    height: 20px;
+    width: 300px;
+    text-align: left;
+}
+
+.joy3{
+  height: 50px;
+  width: 300px;
+  margin-left: 10px;
+  margin-bottom: 20px;
+}
+
+
+
+button{
+    width: 200px;
+    height: 30px ;
+    background-color: rgb(51, 215, 51);
+    margin-left: 10px;
+    color: white;
+  
+
+}
+
+table{
+    border : 1px  solid grey ;
+    border-collapse: collapse;
+    width: 100%;
+
+}
+
+
+
+table th{
+    border : 1px  solid grey ;
+    text-align: left;
+
+}
+
+
+
+
+table td{
+    border : 1px  solid grey ;
+    
+
+}
+
+.xarite{
+    background-color: lightgray;
+}
+
+.bitta{
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+
+
